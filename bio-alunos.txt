@@ -1,0 +1,11 @@
+bio-alunos.txt:
+
+https://github.com/cenorinja/UD-MCA-SEX-012026/tree/main
+
+Nome: andré olivio malafaia da cunha
+RA: 824139394
+Curso: engenharia de Software
+Semestre: 5º
+Bairro: Itaquera
+Se trabalha: Não trabalho
+Objetivo: Atuar com Engenharia de Software
